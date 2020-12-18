@@ -15,4 +15,12 @@ https://github.com/commaai/neo/tree/master/car_harness
 |:---:|:---:|
 |![](https://i.imgur.com/6pHsaKD.png)|![](https://i.imgur.com/0zgAGAc.png)|![](https://i.imgur.com/lC0waTv.png)|
 
+## ODB2-C (female)
+
+|pin #| function | USBC cable colour |
+|:---:||:---:||:---:|
+
+
+
+
 
