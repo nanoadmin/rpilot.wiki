@@ -9,6 +9,10 @@ these should also be found in this repo somewhere
 
 ### pinout 
 
+https://github.com/commaai/neo/tree/master/car_harness
+
+| footing| pinout |
+|:---:|:---:|
+|![](https://i.imgur.com/6pHsaKD.png)|![](https://i.imgur.com/0zgAGAc.png)|![](https://i.imgur.com/NcEXyQ2.png)|
 
 
-![](https://i.imgur.com/6pHsaKD.png)
