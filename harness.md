@@ -19,6 +19,14 @@ https://github.com/commaai/neo/tree/master/car_harness
 
 |pin #| function | USBC cable colour |
 |:---:||:---:||:---:|
+|A1|
+|A1|
+|A1|
+|A1|
+|A1|
+|A1|
+|A1|
+|A1|
 
 
 
