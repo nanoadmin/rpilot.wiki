@@ -3,7 +3,7 @@
 
 This page is mostly only for notes from the developers
 
-
+![](https://imgur.com/DKQxN5z)
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
