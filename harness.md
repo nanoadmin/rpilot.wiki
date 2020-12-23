@@ -22,12 +22,12 @@ https://github.com/commaai/neo/tree/master/car_harness
 |A1|GND|black|black|black|
 |A2|CAN0_H|orange|blue||
 |A3|CAN0_L|purple|yellow||
-|A4|VIN|red|red||
+|A4|VIN|red|red|red|
 |A5|||||
 |A6||||white|
 |A7||||green|
 |A8|SBU1|||brown|
-|A9|VIN|red|red|
+|A9|VIN|red|red|red|
 |A10|CAN1_L|||purple|
 |A11|CAN1_H|||orange|
 |A12|GND|black|black||
