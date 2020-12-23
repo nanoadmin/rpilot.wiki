@@ -30,7 +30,7 @@ https://github.com/commaai/neo/tree/master/car_harness
 |A9|VIN|red|red|red|
 |A10|CAN1_L|||purple|
 |A11|CAN1_H|||orange|
-|A12|GND|black|black||
+|A12|GND|black|black|black|
 |B1|GND|black|black|black|
 |B2|CAN2_H|||blue|
 |B3|CAN2_L|||yellow|
