@@ -17,33 +17,32 @@ https://github.com/commaai/neo/tree/master/car_harness
 
 ## ODB2-C (female)
 
-|pin #| function | USBC cable colour |
-|:---:|:---:|:---:|
-|A1|GND|black|
-|A2|CAN0_H|orange|
-|A3|CAN0_L|purple|
-|A4|VIN|red|
-|A5|||
-|A6|||
-|A7|||
-|A8|SBU1||
-|A9|VIN|red|
-|A10|CAN1_L||
-|A11|CAN1_H||
-|A12|GND|black|
-|B1|GND|black|
-|B2|CAN2_H||
-|B3|CAN2_L||
-|B4|VIN|red|
-|B5|||
-|B6||white|
-|B7||green|
-|B8|SBU2||
-|B9|VIN|red|
-|B10|CAN3_L|blue|
-|B11|CAN3_H|yellow|
-|B12|GND|black|
-
+|pin #| function | USBC cable colour |USBC cable colour (2) |
+|:---:|:---:|:---:|:---:|
+|A1|GND|black|XXXXXXXX|
+|A2|CAN0_H|orange|XXXXXXXX|
+|A3|CAN0_L|purple|XXXXXXXX|
+|A4|VIN|red|XXXXXXXX|
+|A5|||XXXXXXXX|
+|A6|||XXXXXXXX|
+|A7|||XXXXXXXX|
+|A8|SBU1||XXXXXXXX|
+|A9|VIN|red|XXXXXXXX|
+|A10|CAN1_L||XXXXXXXX|
+|A11|CAN1_H||XXXXXXXX|
+|A12|GND|black|XXXXXXXX|
+|B1|GND|black|XXXXXXXX|
+|B2|CAN2_H||XXXXXXXX|
+|B3|CAN2_L||XXXXXXXX|
+|B4|VIN|red|XXXXXXXX|
+|B5|||XXXXXXXX|
+|B6||white|XXXXXXXX|
+|B7||green|XXXXXXXX|
+|B8|SBU2||XXXXXXXX|
+|B9|VIN|red|XXXXXXXX|
+|B10|CAN3_L|blue|XXXXXXXX|
+|B11|CAN3_H|yellow|XXXXXXXX|
+|B12|GND|black|XXXXXXXX|
 
 
 
