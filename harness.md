@@ -17,6 +17,8 @@ https://github.com/commaai/neo/tree/master/car_harness
 
 ## ODB2-C (female)
 
+![](https://raw.githubusercontent.com/nanoadmin/rpilot/main/images/cable_and_pinout.svg)
+
 |pin #| function | USBC cable colour |USBC cable colour TOP |USBC cable colour BTM |
 |:---:|:---:|:---:|:---:|:---:|
 |A1|GND|black|black|black|
